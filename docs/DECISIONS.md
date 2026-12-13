@@ -1,0 +1,10 @@
+# Decisions
+
+- **Queues, not intents, are the target.** A desk routes to teams. The 77 intents were grouped into 9 queues by hand before any model ran, and frozen (`eval/QUEUE_MAPPING.md`). The cost of this choice is that the mapping is my judgement, and a zero-shot LLM has to guess where my boundaries are.
+- **Protocol before models.** `eval/PROTOCOL.md` was written first, with the official split, one seeded 400-ticket sample for every system, and hybrid thresholds fixed in advance. No prompt or threshold was changed after seeing results.
+- **The LLM was tested on 400 tickets, not 3,080.** That was a cost control. Classic models were scored on both the 400 and the full test set, and the two agree within their intervals, so the 400 is a fair read of the whole.
+- **One prompt per LLM, no prompt tuning.** This favours the classic models, which were tuned (only C, by cross-validation on training data). A better prompt could narrow the gap. I did not test that, so I do not claim it.
+- **Cost is reported as measured.** LLM cost comes from the Claude Code CLI at API list price and includes about 650 tokens of CLI overhead per call, so a direct API call would cost somewhat less. Classic cost uses an assumed USD 0.10 per vCPU-hour and is a rounding error either way.
+- **Hybrid built from replayed answers.** No extra LLM calls. Only fixed thresholds are quoted as results. The curve is drawn for the whole range.
+- **Deliberately not done:** fine-tuning a transformer, tuning prompts, calibrating probabilities, multi-label routing, a second language, a live service.
+- **At 100x scale (1,000,000 tickets a month):** the LLM bill for Sonnet on every ticket would be about USD 2,900 a month on these numbers, still small next to people cost. What changes is the work around the model: drift monitoring, a weekly relabel sample from the agents' own corrections, and a retraining job. Latency stops mattering for batch routing and starts mattering for live chat, where the 2.9 s p50 is too slow.

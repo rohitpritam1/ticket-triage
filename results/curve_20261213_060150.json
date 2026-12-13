@@ -1,0 +1,125 @@
+{
+ "timestamp": "2026-12-13T06:00:27",
+ "sizes": [
+  1,
+  5,
+  10,
+  20,
+  50,
+  "all"
+ ],
+ "curves": {
+  "tfidf": {
+   "1": {
+    "n_per_intent": 1,
+    "n_labels": 77,
+    "accuracy_mean": 0.47792207792207797,
+    "accuracy_min": 0.45292207792207795,
+    "accuracy_max": 0.4902597402597403,
+    "macro_f1_mean": 0.4395321429057441,
+    "draws": 5
+   },
+   "5": {
+    "n_per_intent": 5,
+    "n_labels": 385,
+    "accuracy_mean": 0.7585064935064934,
+    "accuracy_min": 0.750974025974026,
+    "accuracy_max": 0.772077922077922,
+    "macro_f1_mean": 0.7445014940422887,
+    "draws": 5
+   },
+   "10": {
+    "n_per_intent": 10,
+    "n_labels": 770,
+    "accuracy_mean": 0.8385714285714286,
+    "accuracy_min": 0.8314935064935065,
+    "accuracy_max": 0.8422077922077922,
+    "macro_f1_mean": 0.8362192119850261,
+    "draws": 5
+   },
+   "20": {
+    "n_per_intent": 20,
+    "n_labels": 1540,
+    "accuracy_mean": 0.885974025974026,
+    "accuracy_min": 0.8827922077922078,
+    "accuracy_max": 0.8915584415584416,
+    "macro_f1_mean": 0.885593919347069,
+    "draws": 5
+   },
+   "50": {
+    "n_per_intent": 50,
+    "n_labels": 3826,
+    "accuracy_mean": 0.9303246753246753,
+    "accuracy_min": 0.925,
+    "accuracy_max": 0.9340909090909091,
+    "macro_f1_mean": 0.9313413659572756,
+    "draws": 5
+   },
+   "all": {
+    "n_per_intent": null,
+    "n_labels": 10003,
+    "accuracy_mean": 0.951948051948052,
+    "accuracy_min": 0.951948051948052,
+    "accuracy_max": 0.951948051948052,
+    "macro_f1_mean": 0.9533313088957528,
+    "draws": 1
+   }
+  },
+  "minilm": {
+   "1": {
+    "n_per_intent": 1,
+    "n_labels": 77,
+    "accuracy_mean": 0.7727272727272727,
+    "accuracy_min": 0.7574675324675325,
+    "accuracy_max": 0.7834415584415585,
+    "macro_f1_mean": 0.764701567907461,
+    "draws": 5
+   },
+   "5": {
+    "n_per_intent": 5,
+    "n_labels": 385,
+    "accuracy_mean": 0.9049999999999999,
+    "accuracy_min": 0.8948051948051948,
+    "accuracy_max": 0.9159090909090909,
+    "macro_f1_mean": 0.9073941678716217,
+    "draws": 5
+   },
+   "10": {
+    "n_per_intent": 10,
+    "n_labels": 770,
+    "accuracy_mean": 0.9324675324675326,
+    "accuracy_min": 0.925,
+    "accuracy_max": 0.9409090909090909,
+    "macro_f1_mean": 0.9339267491553646,
+    "draws": 5
+   },
+   "20": {
+    "n_per_intent": 20,
+    "n_labels": 1540,
+    "accuracy_mean": 0.9453896103896104,
+    "accuracy_min": 0.9428571428571428,
+    "accuracy_max": 0.9467532467532468,
+    "macro_f1_mean": 0.9472171277704622,
+    "draws": 5
+   },
+   "50": {
+    "n_per_intent": 50,
+    "n_labels": 3826,
+    "accuracy_mean": 0.9611688311688311,
+    "accuracy_min": 0.9587662337662337,
+    "accuracy_max": 0.962987012987013,
+    "macro_f1_mean": 0.9617170396851836,
+    "draws": 5
+   },
+   "all": {
+    "n_per_intent": null,
+    "n_labels": 10003,
+    "accuracy_mean": 0.9685064935064935,
+    "accuracy_min": 0.9685064935064935,
+    "accuracy_max": 0.9685064935064935,
+    "macro_f1_mean": 0.9692455967712894,
+    "draws": 1
+   }
+  }
+ }
+}

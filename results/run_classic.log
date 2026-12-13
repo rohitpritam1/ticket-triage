@@ -1,0 +1,18 @@
+== tfidf_lr
+  cv tfidf C=1: queue acc 0.9106
+  cv tfidf C=3: queue acc 0.9362
+  cv tfidf C=10: queue acc 0.9447
+  cv tfidf C=30: queue acc 0.9468
+  cv tfidf C=100: queue acc 0.9452
+== minilm_lr
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5249.76it/s]
+  cv minilm C=1: queue acc 0.9537
+  cv minilm C=3: queue acc 0.9633
+  cv minilm C=10: queue acc 0.9669
+  cv minilm C=30: queue acc 0.9663
+  cv minilm C=100: queue acc 0.9647
+keyword_rules full 0.5994 s400 0.61
+tfidf_lr full 0.9519 s400 0.965
+minilm_lr full 0.9685 s400 0.97
+wrote 20261213_055819

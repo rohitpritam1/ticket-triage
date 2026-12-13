@@ -1,0 +1,291 @@
+{
+ "timestamp": "2026-12-13T05:54:19",
+ "system": "fewshot_haiku",
+ "backend": "claude-cli",
+ "model": "haiku",
+ "shots_per_queue": 4,
+ "n": 20,
+ "unparsed": 0,
+ "accuracy": 0.9,
+ "accuracy_ci": [
+  0.75,
+  1.0
+ ],
+ "macro_f1": 0.8406926406926407,
+ "macro_f1_ci": [
+  0.47776251526251523,
+  0.8765432098765432
+ ],
+ "total_cost_usd": 0.00431742,
+ "cost_per_ticket_usd": 0.000215871,
+ "cost_per_10k_usd": 2.15871,
+ "cli_overhead_cost_per_call_usd": 0.0001368,
+ "cost_per_10k_excl_overhead_usd": 0.79071,
+ "latency_p50_s": 3.124607500009006,
+ "latency_p95_s": 3.626585759953014,
+ "wall_s": 25.445973873138428,
+ "stopped_at_cap": false,
+ "rows": [
+  {
+   "i": 5,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.0005420000000000001,
+   "latency_s": 3.060063300014008,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 2684,
+    "cache_read": 0
+   }
+  },
+  {
+   "i": 152,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.0005455,
+   "latency_s": 3.3079239999642596,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 2704,
+    "cache_read": 0
+   }
+  },
+  {
+   "i": 314,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.0005825,
+   "latency_s": 3.440891800040845,
+   "usage": {
+    "input": 2,
+    "output": 89,
+    "cache_write": 2689,
+    "cache_read": 0
+   }
+  },
+  {
+   "i": 476,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00015426,
+   "latency_s": 3.1487722999881953,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 651,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 607,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00015496000000000002,
+   "latency_s": 3.612586899951566,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 657,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 787,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00015606000000000002,
+   "latency_s": 3.892564099980518,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 655,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 924,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00015736,
+   "latency_s": 3.2595677000354044,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 659,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1084,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00015466,
+   "latency_s": 2.97626849997323,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 653,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1244,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00015586000000000002,
+   "latency_s": 2.929507399967406,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 659,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1389,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00015506000000000002,
+   "latency_s": 2.9216647000284865,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 660,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1529,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00015546000000000003,
+   "latency_s": 2.9301775999483652,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 657,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1685,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00016086000000000003,
+   "latency_s": 2.9992963999975473,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 679,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 1846,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00015646,
+   "latency_s": 3.112993800023105,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 667,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2004,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00015296,
+   "latency_s": 3.1906738000107,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 647,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2160,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00015686,
+   "latency_s": 3.1979444000171497,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 669,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2319,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00015406000000000003,
+   "latency_s": 2.9990914999507368,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 655,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2473,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00015436,
+   "latency_s": 3.0901219000224955,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 654,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2626,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00015716,
+   "latency_s": 3.5371646999847144,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 658,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2769,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00015486,
+   "latency_s": 2.9857351999962702,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 649,
+    "cache_read": 2036
+   }
+  },
+  {
+   "i": 2925,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00015616,
+   "latency_s": 3.136221199994907,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 653,
+    "cache_read": 2036
+   }
+  }
+ ],
+ "note": "run through the Claude Code CLI; cost is the API-list-price equivalent it reports"
+}

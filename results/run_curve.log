@@ -1,0 +1,12 @@
+tfidf 1 0.4779
+tfidf 5 0.7585
+tfidf 10 0.8386
+tfidf 20 0.886
+tfidf 50 0.9303
+tfidf None 0.9519
+minilm 1 0.7727
+minilm 5 0.905
+minilm 10 0.9325
+minilm 20 0.9454
+minilm 50 0.9612
+minilm None 0.9685
