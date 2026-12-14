@@ -18,9 +18,15 @@ from . import data, metrics
 from .queues import ROOT, queue_names
 
 RES, DOCS = ROOT / "results", ROOT / "docs"
-COL = {"rules": "#8a8a8a", "tfidf": "#d98c1f", "minilm": "#2a7fb8", "sonnet": "#b23a48", "haiku": "#6a994e", "hybrid": "#5b3a8c"}
+COL = {"rules": "#8a8a8a", "tfidf": "#d98c1f", "minilm": "#2a7fb8", "sonnet": "#b23a48", "haiku": "#6a994e", "hybrid": "#5b3a8c",
+       "haiku0": "#8fbf6f", "haikur": "#3f6f2a", "minilmq": "#7fb3d9"}
 NICE = {"keyword_rules": "Keyword rules", "tfidf_lr": "TF-IDF + LR", "minilm_lr": "MiniLM + LR",
-        "llm_zeroshot_sonnet": "LLM zero-shot (Sonnet)", "llm_fewshot_haiku": "LLM few-shot (Haiku)"}
+        "llm_zeroshot_sonnet": "LLM zero-shot (Sonnet)", "llm_fewshot_haiku": "LLM few-shot (Haiku)",
+        "llm_zeroshot_haiku": "LLM zero-shot (Haiku)", "llm_retrieval_haiku": "LLM + 5 nearest labelled (Haiku)",
+        "minilm_lr_queue_only": "MiniLM + LR, queue labels only"}
+LLM_FILES = {"llm_zeroshot_sonnet": "llm_zeroshot_sonnet_*.json", "llm_fewshot_haiku": "llm_fewshot_haiku_*.json",
+             "llm_zeroshot_haiku": "llm_zeroshot_haiku_*.json", "llm_retrieval_haiku": "llm_retrieval_haiku_*.json"}
+CLASSIC = ("keyword_rules", "tfidf_lr", "minilm_lr", "minilm_lr_queue_only")
 
 
 def latest(pattern: str) -> dict:
@@ -48,7 +54,7 @@ def main() -> None:
     q = queue_names()
     classic = latest("classic_2*.json")
     preds = pd.read_csv(latest_path("classic_preds_*.csv"))
-    sonnet, haiku = latest("llm_zeroshot_sonnet_*.json"), latest("llm_fewshot_haiku_*.json")
+    llms = {k: latest(v) for k, v in LLM_FILES.items()}
     curve = latest("curve_*.json")
     _, te = data.load()
     idx = np.array(classic["sample_idx"])
@@ -56,20 +62,24 @@ def main() -> None:
     ys = y[idx]
     full = preds
 
+    # Sonnet zero-shot ran once, under mapping v1. Its replies are queue names and are re-scored against v2 here.
     def llm_pred(res):  # predictions aligned to sample-400 order
         m = {r["i"]: r["pred"] for r in res["rows"]}
         return np.array([m[i] for i in idx])
 
     llm_cost_lat = {}
-    for key, res in (("llm_zeroshot_sonnet", sonnet), ("llm_fewshot_haiku", haiku)):
+    for key, res in llms.items():
         m = {r["i"]: r for r in res["rows"]}
         llm_cost_lat[key] = (np.array([m[i]["cost_usd"] for i in idx]), np.array([m[i]["latency_s"] for i in idx]))
 
-    pred400 = {n: full[f"{n}_queue"].to_numpy()[idx] for n in ("keyword_rules", "tfidf_lr", "minilm_lr")}
-    pred400["llm_zeroshot_sonnet"], pred400["llm_fewshot_haiku"] = llm_pred(sonnet), llm_pred(haiku)
+    pred400 = {n: full[f"{n}_queue"].to_numpy()[idx] for n in CLASSIC}
+    for k, res in llms.items():
+        pred400[k] = llm_pred(res)
 
     summary: dict = {"timestamp": datetime.now().isoformat(timespec="seconds"),
-                     "sources": {"classic": classic["_file"], "sonnet": sonnet["_file"], "haiku": haiku["_file"], "curve": curve["_file"]},
+                     "mapping_version": "v2 2026-12-14",
+                     "sources": {"classic": classic["_file"], "curve": curve["_file"], **{k: r["_file"] for k, r in llms.items()}},
+                     "llm_models": {k: {"model": r.get("model"), "model_ids": r.get("model_ids")} for k, r in llms.items()},
                      "backend_note": "LLM numbers: run through the Claude Code CLI; cost is the API-list-price equivalent it reports.",
                      "systems": {}}
     for n, p in pred400.items():
@@ -81,7 +91,7 @@ def main() -> None:
             s["latency_p50_ms"], s["latency_p95_ms"] = cs["latency_p50_ms"], cs["latency_p95_ms"]
             s["cost_per_10k_usd"] = cs.get("cpu_cost_per_10k_usd", 0.0)
         else:
-            res = sonnet if n.endswith("sonnet") else haiku
+            res = llms[n]
             s["latency_p50_ms"], s["latency_p95_ms"] = res["latency_p50_s"] * 1e3, res["latency_p95_s"] * 1e3
             s["cost_per_10k_usd"] = res["cost_per_10k_usd"]
             s["unparsed"] = res["unparsed"]
@@ -90,8 +100,8 @@ def main() -> None:
 
     # paired differences on the same 400 rows
     pd_ = {}
-    for l in ("llm_zeroshot_sonnet", "llm_fewshot_haiku"):
-        for c in ("tfidf_lr", "minilm_lr"):
+    for l in llms:
+        for c in ("tfidf_lr", "minilm_lr", "minilm_lr_queue_only"):
             d, lo, hi = metrics.paired_diff_ci(ys, pred400[l], pred400[c])
             pd_[f"{l}_minus_{c}"] = {"diff": d, "ci": [lo, hi]}
     summary["paired_accuracy_diff_sample400"] = pd_
@@ -101,14 +111,13 @@ def main() -> None:
     ths = np.round(np.arange(0.0, 1.0001, 0.02), 2)
     for c in ("tfidf_lr", "minilm_lr"):
         conf = full[f"{c}_conf"].to_numpy()[idx]
-        for l in ("llm_zeroshot_sonnet", "llm_fewshot_haiku"):
+        for l in ("llm_zeroshot_sonnet", "llm_fewshot_haiku"):  # hybrids use the two original LLM set-ups
             lcost, llat = llm_cost_lat[l]
             ccost = classic["systems"][c]["cpu_cost_per_10k_usd"]
             cl = classic["systems"][c]["latency_p50_ms"] / 1e3
             rows = []
             for t in list(ths) + [1.01]:
-                send = conf < t
-                p = np.where(send, pred400[l], pred400[c])
+                send, p = metrics.hybrid_predict(conf, pred400[c], pred400[l], t)
                 lat = np.where(send, cl + llat, cl)
                 rows.append({"threshold": float(t), "share_to_llm": float(send.mean()), "accuracy": metrics.accuracy(ys, p),
                              "macro_f1": metrics.macro_f1(ys, p, q),
@@ -116,18 +125,14 @@ def main() -> None:
                              "latency_p50_s": float(np.median(lat))})
             hyb[f"{c}+{l}"] = rows
     summary["hybrid_curves"] = hyb
-    fixed = {}
-    for k, rows in hyb.items():
-        fixed[k] = [r for r in rows if r["threshold"] in (0.3, 0.5, 0.7, 0.9)]
-        for r in fixed[k]:
-            p = None
+    fixed = {k: [r for r in rows if r["threshold"] in (0.3, 0.5, 0.7, 0.9)] for k, rows in hyb.items()}
     summary["hybrid_fixed_thresholds"] = fixed
     # confidence intervals for the pre-registered operating points
     c, l = "minilm_lr", "llm_zeroshot_sonnet"
     ci = {}
     conf = full[f"{c}_conf"].to_numpy()[idx]
     for t in (0.3, 0.5, 0.7, 0.9):
-        p = np.where(conf < t, pred400[l], pred400[c])
+        _, p = metrics.hybrid_predict(conf, pred400[c], pred400[l], t)
         ci[str(t)] = metrics.summarize(ys, p, q)
     summary["hybrid_minilm_sonnet_ci"] = ci
 
@@ -149,19 +154,20 @@ def main() -> None:
     # ---- charts
     # 1 accuracy vs cost
     fig, ax = plt.subplots(figsize=(7.6, 4.6))
-    spec = [("keyword_rules", "rules"), ("tfidf_lr", "tfidf"), ("minilm_lr", "minilm"), ("llm_zeroshot_sonnet", "sonnet"), ("llm_fewshot_haiku", "haiku")]
+    spec = [("keyword_rules", "rules"), ("tfidf_lr", "tfidf"), ("minilm_lr", "minilm"), ("llm_zeroshot_sonnet", "sonnet"), ("llm_fewshot_haiku", "haiku"),
+            ("llm_zeroshot_haiku", "haiku0"), ("llm_retrieval_haiku", "haikur")]
     floor = 0.001
     for n, ckey in spec:
         s = summary["systems"][n]["sample400"]
         x = max(summary["systems"][n]["cost_per_10k_usd"], floor)
         ax.errorbar(x, s["accuracy"] * 100, yerr=[[100 * (s["accuracy"] - s["accuracy_ci"][0])], [100 * (s["accuracy_ci"][1] - s["accuracy"])]],
                     fmt="o", color=COL[ckey], capsize=3, ms=8)
-        off = {"tfidf": (10, 12), "rules": (8, -12), "minilm": (10, -14)}.get(ckey, (8, -12))
+        off = {"tfidf": (10, 12), "rules": (8, -12), "minilm": (10, -14), "haiku0": (10, -24), "haiku": (10, -6), "haikur": (8, 8)}.get(ckey, (8, -12))
         ax.annotate(NICE[n], (x, s["accuracy"] * 100), textcoords="offset points", xytext=off, fontsize=9, color=COL[ckey], ha="left")
     hy = hyb["minilm_lr+llm_zeroshot_sonnet"]
     ax.plot([max(r["cost_per_10k_usd"], floor) for r in hy], [100 * r["accuracy"] for r in hy], "-", color=COL["hybrid"], lw=1.4, label="Hybrid (MiniLM first, Sonnet for low confidence)")
     ax.set_xscale("log")
-    ax.set_xlabel("Cost per 10,000 tickets, USD (log scale)")
+    ax.set_xlabel("Cost per 10,000 tickets, USD (log scale; LLM cost as measured through the CLI, an upper bound)")
     ax.set_ylabel("Queue accuracy on sample-400, %  (95% CI)")
     ax.set_title("Accuracy against cost (costs below \\$0.001 are drawn at \\$0.001)")
     ax.legend(loc="lower right", fontsize=8)

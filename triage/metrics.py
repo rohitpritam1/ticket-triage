@@ -61,9 +61,14 @@ def cost_per_10k(cost_per_ticket_usd: float) -> float:
     return cost_per_ticket_usd * 10_000
 
 
-def hybrid_point(conf: np.ndarray, classic_pred, llm_pred, y, threshold: float) -> tuple[float, float]:
-    """Send tickets with classic confidence < threshold to the LLM. Returns (share sent to LLM, accuracy)."""
-    conf, classic_pred, llm_pred, y = map(np.asarray, (conf, classic_pred, llm_pred, y))
+def hybrid_predict(conf, classic_pred, llm_pred, threshold: float) -> tuple[np.ndarray, np.ndarray]:
+    """Send tickets with classic confidence < threshold to the LLM. Returns (send mask, final predictions)."""
+    conf, classic_pred, llm_pred = map(np.asarray, (conf, classic_pred, llm_pred))
     send = conf < threshold
-    pred = np.where(send, llm_pred, classic_pred)
-    return float(send.mean()), float((pred == y).mean())
+    return send, np.where(send, llm_pred, classic_pred)
+
+
+def hybrid_point(conf: np.ndarray, classic_pred, llm_pred, y, threshold: float) -> tuple[float, float]:
+    """Returns (share sent to LLM, accuracy)."""
+    send, pred = hybrid_predict(conf, classic_pred, llm_pred, threshold)
+    return float(send.mean()), float((pred == np.asarray(y)).mean())

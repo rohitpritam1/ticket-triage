@@ -51,9 +51,9 @@ def _model():
 class QueueModel:
     """features(text) -> logistic regression over intents -> queue probabilities."""
 
-    def __init__(self, kind: str, C: float = 10.0):
+    def __init__(self, kind: str, C: float = 10.0, queue_labels: bool = False):
         assert kind in ("tfidf", "minilm")
-        self.kind, self.C = kind, C
+        self.kind, self.C, self.queue_labels = kind, C, queue_labels  # queue_labels: fit on queue labels directly, no intent supervision
         self.vec = None
         self.lr: LogisticRegression | None = None
         self.i2q = intent_to_queue()
@@ -80,7 +80,7 @@ class QueueModel:
         # matrix summing intent columns into queue columns
         self.agg = np.zeros((len(self.lr.classes_), len(self.queues)))
         for j, it in enumerate(self.lr.classes_):
-            self.agg[j, self.queues.index(self.i2q[it])] = 1.0
+            self.agg[j, self.queues.index(it if self.queue_labels else self.i2q[it])] = 1.0
         return self
 
     def predict_proba(self, texts, X=None) -> tuple[np.ndarray, np.ndarray]:
@@ -93,7 +93,7 @@ class QueueModel:
         return {"intent": self.lr.classes_[pi.argmax(1)], "queue": np.array(self.queues)[pq.argmax(1)], "conf": pq.max(1)}
 
 
-def choose_C(kind: str, texts, intents, queues, seed: int = 0) -> tuple[float, dict]:
+def choose_C(kind: str, texts, intents, queues, seed: int = 0, queue_labels: bool = False) -> tuple[float, dict]:
     """5-fold cross-validation on the training set only. Score = queue accuracy."""
     texts = np.asarray(texts)
     intents, queues = np.asarray(intents), np.asarray(queues)
@@ -104,10 +104,10 @@ def choose_C(kind: str, texts, intents, queues, seed: int = 0) -> tuple[float, d
         accs = []
         for tr, va in skf.split(texts, intents):
             if Xall is not None:
-                m = QueueModel(kind, C).fit(None, intents[tr], X=Xall[tr])
+                m = QueueModel(kind, C, queue_labels).fit(None, intents[tr], X=Xall[tr])
                 pred = m.predict(None, X=Xall[va])["queue"]
             else:
-                m = QueueModel(kind, C).fit(texts[tr], intents[tr])
+                m = QueueModel(kind, C, queue_labels).fit(texts[tr], intents[tr])
                 pred = m.predict(texts[va])["queue"]
             accs.append(float((pred == queues[va]).mean()))
         scores[C] = float(np.mean(accs))

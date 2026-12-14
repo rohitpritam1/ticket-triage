@@ -1,0 +1,75 @@
+{
+ "timestamp": "2026-12-14T06:12:09",
+ "overhead_tokens_assumed": {
+  "sonnet": 641,
+  "haiku": 662
+ },
+ "ticket_tokens_estimate": 18.55811688311688,
+ "prices_usd_per_m_tokens": {
+  "claude-sonnet-5-5": [
+   2.0,
+   10.0,
+   2.5,
+   0.2
+  ],
+  "claude-haiku-5-5": [
+   0.1,
+   0.5,
+   0.125,
+   0.01
+  ]
+ },
+ "minilm_cost_per_10k_usd": 0.002434499513967441,
+ "minilm_source": "classic_20261214_045034.json",
+ "minilm_note": "measured CPU seconds per ticket times an assumed $0.10 per vCPU-hour",
+ "systems": {
+  "zeroshot_sonnet": {
+   "cli_cost_per_10k_usd": 29.436685,
+   "mean_context_tokens_cli": 1401.0949999999998,
+   "mean_prompt_tokens_api_estimate": 760.0949999999998,
+   "mean_output_tokens": 29.28,
+   "api_no_cache_per_10k_usd": 18.129899999999996,
+   "api_cached_per_10k_usd": 4.782236103896104,
+   "source": "llm_zeroshot_sonnet_20261213_061244.json",
+   "cli_cost_x_minilm": 12091.472941815377,
+   "api_no_cache_x_minilm": 7447.074807771954,
+   "api_cached_x_minilm": 1964.3610838527616
+  },
+  "fewshot_haiku": {
+   "cli_cost_per_10k_usd": 1.5823262499999997,
+   "mean_context_tokens_cli": 2715.0950000000003,
+   "mean_prompt_tokens_api_estimate": 2053.0950000000003,
+   "mean_output_tokens": 9.775,
+   "api_no_cache_per_10k_usd": 2.10197,
+   "api_cached_per_10k_usd": 0.2708868051948051,
+   "source": "llm_fewshot_haiku_20261214_051617.json",
+   "cli_cost_x_minilm": 649.959567016435,
+   "api_no_cache_x_minilm": 863.4094966708265,
+   "api_cached_x_minilm": 111.2700181867557
+  },
+  "zeroshot_haiku": {
+   "cli_cost_per_10k_usd": 1.5039345000000002,
+   "mean_context_tokens_cli": 1422.095,
+   "mean_prompt_tokens_api_estimate": 760.095,
+   "mean_output_tokens": 21.185,
+   "api_no_cache_per_10k_usd": 0.8660200000000001,
+   "api_cached_per_10k_usd": 0.1986368051948052,
+   "source": "llm_zeroshot_haiku_20261214_054546.json",
+   "cli_cost_x_minilm": 617.7592114401685,
+   "api_no_cache_x_minilm": 355.7281465990805,
+   "api_cached_x_minilm": 81.59246040312077
+  },
+  "retrieval_haiku": {
+   "cli_cost_per_10k_usd": 1.8332205000000006,
+   "mean_context_tokens_cli": 1609.4099999999999,
+   "mean_prompt_tokens_api_estimate": 947.4099999999999,
+   "mean_output_tokens": 13.565,
+   "api_no_cache_per_10k_usd": 1.0152349999999997,
+   "api_cached_per_10k_usd": 0.3478518051948051,
+   "source": "llm_retrieval_haiku_20261214_061045.json",
+   "cli_cost_x_minilm": 753.0174023376362,
+   "api_no_cache_x_minilm": 417.02000521063866,
+   "api_cached_x_minilm": 142.8843190146791
+  }
+ }
+}

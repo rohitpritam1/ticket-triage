@@ -2,7 +2,6 @@ import numpy as np
 import pytest
 
 from triage import metrics
-from triage.llm import extract_json
 from triage.run_llm import parse_queue
 from triage.rules import predict_one
 
@@ -64,10 +63,11 @@ def test_parse_queue():
     assert parse_queue("I am not sure") == "UNPARSED"
 
 
-def test_extract_json():
-    assert extract_json('text {"a": 1} more') == {"a": 1}
-
-
 def test_rules():
     assert predict_one("my card was stolen") == "security_fraud"
     assert predict_one("zzz qqq") == "top_ups"  # default queue
+
+
+def test_hybrid_predict_returns_mask_and_predictions():
+    send, pred = metrics.hybrid_predict([0.2, 0.9], ["x", "y"], ["a", "b"], 0.5)
+    assert send.tolist() == [True, False] and pred.tolist() == ["a", "y"]

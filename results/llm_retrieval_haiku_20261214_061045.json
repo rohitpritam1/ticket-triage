@@ -1,0 +1,5236 @@
+{
+ "timestamp": "2026-12-14T06:10:45",
+ "system": "retrieval_haiku",
+ "backend": "claude-cli",
+ "model": "haiku",
+ "model_ids": [
+  "claude-haiku-5-5"
+ ],
+ "mapping_version": "v2 2026-12-14",
+ "example_mode": "retrieval",
+ "shots_per_queue": 0,
+ "n": 400,
+ "unparsed": 0,
+ "accuracy": 0.9675,
+ "accuracy_ci": [
+  0.95,
+  0.9825
+ ],
+ "macro_f1": 0.9693940090598103,
+ "macro_f1_ci": [
+  0.9517407030708263,
+  0.9843659016092954
+ ],
+ "total_cost_usd": 0.07332882000000002,
+ "cost_per_ticket_usd": 0.00018332205000000005,
+ "cost_per_10k_usd": 1.8332205000000006,
+ "cli_overhead_cost_per_call_usd": 8.930000000000001e-06,
+ "cost_per_10k_excl_overhead_usd": 1.7439205000000004,
+ "latency_p50_s": 3.721121899987338,
+ "latency_p95_s": 4.53930772502208,
+ "wall_s": 1496.9890477657318,
+ "stopped_at_cap": false,
+ "rows": [
+  {
+   "i": 5,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017522000000000002,
+   "latency_s": 3.6865423999843188,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 6,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018342000000000003,
+   "latency_s": 3.7692321999929845,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 853,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 19,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018762000000000002,
+   "latency_s": 3.8001133000361733,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 874,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 20,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018402000000000002,
+   "latency_s": 3.5944584000390023,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 21,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018022,
+   "latency_s": 3.613960499991663,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 837,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 37,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018002000000000003,
+   "latency_s": 5.198667999997269,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 43,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018102,
+   "latency_s": 3.6951510999933816,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 841,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 46,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017922,
+   "latency_s": 4.3010242999880575,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 832,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 54,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017522000000000002,
+   "latency_s": 3.6344983000308275,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 56,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018242,
+   "latency_s": 4.051762899965979,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 59,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018222,
+   "latency_s": 3.7125845000264235,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 81,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017572,
+   "latency_s": 4.224162200000137,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 91,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017472,
+   "latency_s": 3.9506878000102006,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 105,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017732,
+   "latency_s": 3.6925970999873243,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 106,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017452,
+   "latency_s": 4.228738399979193,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 111,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017652,
+   "latency_s": 3.5868291999795474,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 122,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018252,
+   "latency_s": 3.9115546999964863,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 851,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 128,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00019031999999999998,
+   "latency_s": 3.780999999959022,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 890,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 133,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018952,
+   "latency_s": 3.7031162999919616,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 886,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 140,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018472,
+   "latency_s": 3.575534500007052,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 862,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 152,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00019192000000000002,
+   "latency_s": 3.6460023999679834,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 898,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 160,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018452,
+   "latency_s": 3.7916256000171416,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 861,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 167,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018372,
+   "latency_s": 3.5844352999702096,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 857,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 183,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017691999999999998,
+   "latency_s": 3.6542225999874063,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 823,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 187,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018192,
+   "latency_s": 3.757379300019238,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 196,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018412,
+   "latency_s": 4.01372500002617,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 859,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 216,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018112,
+   "latency_s": 3.609354499960318,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 844,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 221,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018012,
+   "latency_s": 4.066144399985205,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 225,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018512,
+   "latency_s": 3.6295241999905556,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 864,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 229,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00021012000000000003,
+   "latency_s": 3.5772546000080183,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 989,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 230,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018212,
+   "latency_s": 4.157699799980037,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 849,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 255,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017452,
+   "latency_s": 3.981020700011868,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 261,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017372,
+   "latency_s": 4.295200099993963,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 265,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017252,
+   "latency_s": 3.7864371000323445,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 269,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017872,
+   "latency_s": 4.26504249998834,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 842,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 278,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017352,
+   "latency_s": 3.85980269999709,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 287,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017982000000000002,
+   "latency_s": 4.149083100026473,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 290,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017842000000000002,
+   "latency_s": 3.7431807999964803,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 828,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 312,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017822,
+   "latency_s": 3.908300299954135,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 827,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 313,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017442000000000003,
+   "latency_s": 4.041858899989165,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 314,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018122,
+   "latency_s": 3.644341299950611,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 842,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 324,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017102,
+   "latency_s": 3.5582800000556745,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 801,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 330,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017762000000000002,
+   "latency_s": 5.118678200000431,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 834,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 340,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017382,
+   "latency_s": 3.908997799968347,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 815,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 352,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017882000000000003,
+   "latency_s": 4.855405499984045,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 354,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017502000000000001,
+   "latency_s": 3.9641970999655314,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 372,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017432,
+   "latency_s": 3.7543546999804676,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 810,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 381,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 3.7092024999437854,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 384,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017572,
+   "latency_s": 4.262485400016885,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 387,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017572,
+   "latency_s": 4.121663700032514,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 393,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017992,
+   "latency_s": 3.978667500021402,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 408,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017452,
+   "latency_s": 3.825867199979257,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 409,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018312000000000002,
+   "latency_s": 4.019275899976492,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 854,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 413,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017872,
+   "latency_s": 3.6157876000506803,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 832,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 416,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017572,
+   "latency_s": 4.0597195999580435,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 433,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017912,
+   "latency_s": 3.778516700025648,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 834,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 449,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 4.4105612999992445,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 458,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017552,
+   "latency_s": 3.801104900019709,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 462,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018632000000000002,
+   "latency_s": 3.767198199988343,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 875,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 464,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 3.874789299967233,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 476,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017272,
+   "latency_s": 3.7197015000274405,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 487,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017092,
+   "latency_s": 5.563357100007124,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 489,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017152,
+   "latency_s": 4.183179100044072,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 806,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 505,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016972,
+   "latency_s": 4.089641600032337,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 797,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 507,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017112,
+   "latency_s": 4.078363000007812,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 511,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017052,
+   "latency_s": 3.70920159999514,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 801,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 521,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00021611999999999998,
+   "latency_s": 4.025498899980448,
+   "usage": {
+    "input": 2,
+    "output": 87,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 534,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018092,
+   "latency_s": 4.036747000005562,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 545,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018892,
+   "latency_s": 3.7460949000087567,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 888,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 549,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017432,
+   "latency_s": 4.362288400006946,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 815,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 551,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017272,
+   "latency_s": 4.018229999986943,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 552,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017292000000000002,
+   "latency_s": 3.8445162999560125,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 565,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018432,
+   "latency_s": 3.847627699957229,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 860,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 579,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018352,
+   "latency_s": 3.7007504999637604,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 582,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018632,
+   "latency_s": 4.036412900022697,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 870,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 586,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017662,
+   "latency_s": 3.6144907000125386,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 592,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017691999999999998,
+   "latency_s": 4.019018699997105,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 823,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 601,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00020562000000000003,
+   "latency_s": 4.075334699999075,
+   "usage": {
+    "input": 2,
+    "output": 70,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 602,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017612,
+   "latency_s": 3.9966597000020556,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 603,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017402000000000002,
+   "latency_s": 3.856587399961427,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 607,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017702000000000004,
+   "latency_s": 4.019701699959114,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 831,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 630,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017702000000000004,
+   "latency_s": 4.292982999992091,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 831,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 641,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018342000000000003,
+   "latency_s": 3.71908579999581,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 863,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 646,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017622000000000002,
+   "latency_s": 4.00958020001417,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 827,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 647,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018302000000000002,
+   "latency_s": 3.569347499986179,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 861,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 652,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00016842000000000002,
+   "latency_s": 3.721367600024678,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 788,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 671,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017142,
+   "latency_s": 4.005341899988707,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 679,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00020562000000000003,
+   "latency_s": 3.7868999000056647,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 974,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 688,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017412,
+   "latency_s": 3.9436222000513226,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 693,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00016872,
+   "latency_s": 3.9398295000428334,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 792,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 707,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 3.767903900006786,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 712,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017172000000000002,
+   "latency_s": 4.035118500003591,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 715,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00018852,
+   "latency_s": 4.2545547999907285,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 891,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 726,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017162000000000001,
+   "latency_s": 3.8768002999713644,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 732,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017342000000000003,
+   "latency_s": 3.7593481999938376,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 742,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017222000000000003,
+   "latency_s": 4.063773999980185,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 744,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017222000000000003,
+   "latency_s": 3.6670333999791183,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 747,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00016982000000000002,
+   "latency_s": 4.230187600012869,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 795,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 764,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018232,
+   "latency_s": 3.8723021000041626,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 850,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 784,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00023652000000000002,
+   "latency_s": 4.13260850001825,
+   "usage": {
+    "input": 2,
+    "output": 117,
+    "cache_write": 851,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 787,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 4.785101099987514,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 791,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00019472,
+   "latency_s": 3.6306409999961033,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 912,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 796,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.6779795000329614,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 804,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00020791999999999997,
+   "latency_s": 3.659296300029382,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 978,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 805,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018172,
+   "latency_s": 3.8970511000370607,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 822,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017812,
+   "latency_s": 3.7363965999684297,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 829,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 824,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018472,
+   "latency_s": 3.788399600016419,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 862,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 827,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018032,
+   "latency_s": 3.841585199988913,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 829,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00022192000000000002,
+   "latency_s": 3.9169011999620125,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 1048,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 840,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00022372,
+   "latency_s": 4.024650200037286,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 1067,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 861,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00022212000000000002,
+   "latency_s": 3.907576599973254,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 1059,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 864,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017952,
+   "latency_s": 3.9997223000391386,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 846,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 872,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00018072000000000002,
+   "latency_s": 3.9782281999941915,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 852,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 878,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017532,
+   "latency_s": 3.9953156000119634,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 885,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017172000000000002,
+   "latency_s": 4.293233499978669,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 886,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017712,
+   "latency_s": 3.861014400026761,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 834,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 895,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017562,
+   "latency_s": 3.662174800003413,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 906,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017292000000000002,
+   "latency_s": 4.213020699971821,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 914,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017112,
+   "latency_s": 3.7265823999769054,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 922,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017602,
+   "latency_s": 3.997904399991967,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 924,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018122,
+   "latency_s": 4.730563299963251,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 842,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 931,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018222,
+   "latency_s": 3.653092499997001,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 941,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017682,
+   "latency_s": 4.194441100000404,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 955,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018162,
+   "latency_s": 3.716897600039374,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 844,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 975,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016992,
+   "latency_s": 3.752572200028226,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 798,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 978,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016752000000000002,
+   "latency_s": 4.158015799999703,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 786,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 989,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016872,
+   "latency_s": 3.6287289999891073,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 792,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 990,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016732000000000002,
+   "latency_s": 5.055937300028745,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 785,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 992,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017092,
+   "latency_s": 4.494643200014252,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1010,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018202000000000002,
+   "latency_s": 3.6527235999819823,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1016,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017342000000000003,
+   "latency_s": 4.067772000038531,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1021,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017282000000000002,
+   "latency_s": 3.8793367000180297,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 810,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1035,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017042,
+   "latency_s": 4.357612400024664,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 798,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1037,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017302000000000002,
+   "latency_s": 3.757874900009483,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1042,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00019202000000000002,
+   "latency_s": 3.5702225999557413,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 906,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1048,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018262,
+   "latency_s": 3.6659201000002213,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 859,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1058,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018442,
+   "latency_s": 3.810809899994638,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 868,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1062,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018722,
+   "latency_s": 3.5723110999679193,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 882,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1064,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017862000000000002,
+   "latency_s": 4.041267900029197,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1080,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 4.537704800022766,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1084,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017872,
+   "latency_s": 3.6057462000171654,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 837,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1091,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00020892,
+   "latency_s": 3.6768207999994047,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 988,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1096,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00020372,
+   "latency_s": 3.881756499991752,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 962,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1102,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019032,
+   "latency_s": 3.871384500002023,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 895,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1114,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018092,
+   "latency_s": 3.757818500045687,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 843,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1134,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017722000000000001,
+   "latency_s": 3.626125200011302,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 827,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1139,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017122,
+   "latency_s": 3.603418899991084,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 797,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1147,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017022,
+   "latency_s": 3.7152216999675147,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 792,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1158,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017222,
+   "latency_s": 3.7437561999540776,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 802,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1159,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017142,
+   "latency_s": 3.852173099992797,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 798,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1178,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00018722,
+   "latency_s": 3.9189576000208035,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 877,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1182,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00018002,
+   "latency_s": 3.8135321000008844,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 841,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1187,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017422000000000002,
+   "latency_s": 3.8695336999953724,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1192,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017422000000000002,
+   "latency_s": 3.56894420000026,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1199,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017482,
+   "latency_s": 3.7842274000286125,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 815,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1211,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017642,
+   "latency_s": 3.939069199957885,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 823,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1212,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017462000000000003,
+   "latency_s": 3.723200500011444,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1228,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017582,
+   "latency_s": 3.7941826000460424,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1229,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017482,
+   "latency_s": 3.668854799994733,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 815,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1237,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017382,
+   "latency_s": 3.767001000000164,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 810,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1244,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017802,
+   "latency_s": 4.591397300013341,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 826,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1245,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00023442,
+   "latency_s": 4.7033043000265025,
+   "usage": {
+    "input": 2,
+    "output": 124,
+    "cache_write": 823,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1252,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00024532000000000004,
+   "latency_s": 4.569763300009072,
+   "usage": {
+    "input": 2,
+    "output": 141,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1260,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017502000000000001,
+   "latency_s": 3.792324199981522,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1265,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00022482,
+   "latency_s": 4.324794599961024,
+   "usage": {
+    "input": 2,
+    "output": 106,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1278,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00023202,
+   "latency_s": 4.070789499965031,
+   "usage": {
+    "input": 2,
+    "output": 118,
+    "cache_write": 826,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1281,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017092,
+   "latency_s": 4.11668620002456,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1291,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017252,
+   "latency_s": 3.6545914000016637,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1299,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017132,
+   "latency_s": 3.8317036000080407,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 805,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1300,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.593756999995094,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1309,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00018152,
+   "latency_s": 4.332751400012057,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1314,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00018112000000000003,
+   "latency_s": 3.973245000001043,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 854,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1327,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017802000000000003,
+   "latency_s": 3.8032138000125997,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1336,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017502000000000001,
+   "latency_s": 3.614584000024479,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1341,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017942,
+   "latency_s": 4.236526499968022,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 843,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1348,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017302000000000002,
+   "latency_s": 3.9415333999786526,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1349,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017602,
+   "latency_s": 3.5565882999799214,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 826,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1366,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017412,
+   "latency_s": 3.6938170999637805,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1369,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017552,
+   "latency_s": 4.372090199962258,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 826,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1387,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017532,
+   "latency_s": 3.6919349000090733,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1389,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017732000000000002,
+   "latency_s": 3.85520930000348,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1393,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017692,
+   "latency_s": 3.9378179000341333,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 833,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1394,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018042,
+   "latency_s": 4.127507199998945,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1404,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017852000000000002,
+   "latency_s": 3.619861600047443,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1407,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019092000000000002,
+   "latency_s": 4.264479800011031,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 898,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1426,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017732000000000002,
+   "latency_s": 4.16562739998335,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1431,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 4.202760500018485,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1435,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018132,
+   "latency_s": 4.0402316999970935,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 850,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1436,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017912,
+   "latency_s": 4.784660000004806,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1451,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017132,
+   "latency_s": 4.021767199970782,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 805,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1454,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017092,
+   "latency_s": 3.8150100000202656,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1455,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017032,
+   "latency_s": 3.8716145000071265,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 800,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1456,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017192000000000002,
+   "latency_s": 4.019218200002797,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1474,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017112,
+   "latency_s": 3.810780200001318,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1490,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018092,
+   "latency_s": 3.6918117000022903,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1493,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00022152,
+   "latency_s": 4.2671744000399485,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 1051,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1498,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00020772,
+   "latency_s": 3.567103900015354,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 982,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1505,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018252,
+   "latency_s": 4.022016299946699,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1513,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018192000000000002,
+   "latency_s": 3.72731930000009,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 853,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1527,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017332,
+   "latency_s": 4.969672599982005,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 810,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1529,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017692,
+   "latency_s": 3.8204750000149943,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 828,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1536,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017472,
+   "latency_s": 4.054410499986261,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1541,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 4.780488400021568,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1559,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017732000000000002,
+   "latency_s": 3.987227100005839,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1560,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018352,
+   "latency_s": 3.9135146000189707,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 856,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1572,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018492,
+   "latency_s": 4.308851199981291,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 863,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1574,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00021172,
+   "latency_s": 3.6722483999910764,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 997,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1589,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017952000000000002,
+   "latency_s": 4.819620399968699,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1595,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00024562,
+   "latency_s": 4.265082900004927,
+   "usage": {
+    "input": 2,
+    "output": 140,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1606,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018492,
+   "latency_s": 3.801420000032522,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 863,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1612,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017552,
+   "latency_s": 3.980823000019882,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1616,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00035804,
+   "latency_s": 4.716937799996231,
+   "usage": {
+    "input": 4,
+    "output": 12,
+    "cache_write": 1682,
+    "cache_read": 1524
+   }
+  },
+  {
+   "i": 1619,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 3.670323300000746,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1625,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017652,
+   "latency_s": 4.1082133000018075,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1659,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017992,
+   "latency_s": 3.713314499997068,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 843,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1660,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018051999999999999,
+   "latency_s": 3.6160400999942794,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 846,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1669,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018452,
+   "latency_s": 3.690864000003785,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 866,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1671,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017412000000000002,
+   "latency_s": 3.4551734999986365,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1676,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017472,
+   "latency_s": 4.007181400025729,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1683,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018212,
+   "latency_s": 3.5456057999981567,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 849,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1685,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00020972000000000002,
+   "latency_s": 4.076493699976709,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 987,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1692,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018952,
+   "latency_s": 3.618255599983968,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 886,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1707,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017852000000000002,
+   "latency_s": 3.968251499987673,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 831,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1713,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018032,
+   "latency_s": 4.02863499999512,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1723,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00016932,
+   "latency_s": 3.6668209999916144,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 795,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1727,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00016852000000000002,
+   "latency_s": 4.007928399951197,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 791,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1730,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00019592,
+   "latency_s": 3.950012599991169,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 918,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1736,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017432,
+   "latency_s": 3.839760100003332,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1757,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017092,
+   "latency_s": 3.5109669000376016,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1762,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017852000000000002,
+   "latency_s": 3.6196351000107825,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 831,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1768,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018312000000000002,
+   "latency_s": 4.127807500015479,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 854,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1774,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00021032,
+   "latency_s": 3.556133299949579,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 990,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1775,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018932,
+   "latency_s": 3.949159800016787,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 885,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1791,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018032,
+   "latency_s": 3.5842552999965847,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1797,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00023292,
+   "latency_s": 3.8920362000353634,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 1103,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1803,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00020712,
+   "latency_s": 3.613190899952315,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 974,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1810,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017492,
+   "latency_s": 4.125843800022267,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1816,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017812,
+   "latency_s": 3.5751541000208817,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 829,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1818,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00018591999999999998,
+   "latency_s": 4.135220600001048,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 868,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1838,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017592,
+   "latency_s": 3.8810868000146,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1846,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017812,
+   "latency_s": 3.9252947999630123,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1856,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017092,
+   "latency_s": 3.633116999990307,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1857,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00016772000000000003,
+   "latency_s": 3.5079524000175297,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 787,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1873,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00022252000000000003,
+   "latency_s": 3.8807392999879085,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 1061,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1874,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00029402000000000003,
+   "latency_s": 5.4305982000078075,
+   "usage": {
+    "input": 2,
+    "output": 238,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1881,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017582,
+   "latency_s": 4.285592200001702,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1892,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017782000000000003,
+   "latency_s": 4.419875199964736,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1907,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017102000000000003,
+   "latency_s": 3.9120253000291996,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 796,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1912,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017942,
+   "latency_s": 3.7757984999916516,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1916,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017842000000000002,
+   "latency_s": 3.638666699989699,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 833,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1930,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017532,
+   "latency_s": 3.533683200017549,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1932,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017272,
+   "latency_s": 3.9721097000292502,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1934,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017772,
+   "latency_s": 3.741091299976688,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 832,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1942,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.7208761999499984,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1955,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019052,
+   "latency_s": 3.8021884000045247,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 896,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1961,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00026382,
+   "latency_s": 4.385339999978896,
+   "usage": {
+    "input": 2,
+    "output": 152,
+    "cache_write": 900,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1965,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017932,
+   "latency_s": 3.9825168999959715,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1970,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 4.492744099989068,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1971,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017312,
+   "latency_s": 4.1229862999753095,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 1972,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00019931999999999998,
+   "latency_s": 5.383206700033043,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 935,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2004,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017362000000000004,
+   "latency_s": 3.754971799964551,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 809,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2015,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017662,
+   "latency_s": 3.6820797999971546,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2022,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017702,
+   "latency_s": 3.559497400012333,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 826,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2030,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017442000000000003,
+   "latency_s": 3.0313980000209995,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2035,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017502000000000001,
+   "latency_s": 4.006714200018905,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2058,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017192000000000002,
+   "latency_s": 4.230875500012189,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2064,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017192000000000002,
+   "latency_s": 3.508203000004869,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2067,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.6522228000103496,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2071,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00018232,
+   "latency_s": 4.664772799995262,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 860,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2076,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017312000000000002,
+   "latency_s": 3.204628400038928,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2086,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017652,
+   "latency_s": 2.9810639999923296,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2090,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017952000000000002,
+   "latency_s": 3.3592262000311166,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2096,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.066168999997899,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2101,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00025612000000000003,
+   "latency_s": 4.254060100007337,
+   "usage": {
+    "input": 2,
+    "output": 161,
+    "cache_write": 839,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2109,
+   "reply": "disputes_refunds",
+   "pred": "disputes_refunds",
+   "cost_usd": 0.00018112,
+   "latency_s": 3.5110808000317775,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 844,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2126,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017892,
+   "latency_s": 3.0844998999964446,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2127,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017312000000000002,
+   "latency_s": 3.4568124000215903,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 809,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2128,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017212,
+   "latency_s": 3.4103230999899097,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2130,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017392000000000002,
+   "latency_s": 3.3872815999784507,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2154,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017112,
+   "latency_s": 3.1616553000058047,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 799,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2160,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00019492,
+   "latency_s": 3.2592101999907754,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 923,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2166,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017632000000000002,
+   "latency_s": 3.4415655999910086,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2173,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00018032,
+   "latency_s": 3.1585711000370793,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 850,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2185,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017732000000000002,
+   "latency_s": 3.2481387999723665,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 835,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2188,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017472,
+   "latency_s": 3.370720300008543,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 822,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2195,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017512,
+   "latency_s": 3.176267100032419,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2212,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017492,
+   "latency_s": 3.4191809999756515,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2213,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00022612,
+   "latency_s": 3.142514100007247,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 1069,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2232,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017972,
+   "latency_s": 3.2261693000327796,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 837,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2238,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018292000000000002,
+   "latency_s": 3.2511871999595314,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 853,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2239,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017972,
+   "latency_s": 3.4817077000043355,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 837,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2251,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00016732000000000002,
+   "latency_s": 3.1076496999594383,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 785,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2253,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00026772,
+   "latency_s": 3.730161899991799,
+   "usage": {
+    "input": 2,
+    "output": 181,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2254,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00018452,
+   "latency_s": 3.0578621000167914,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 871,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2257,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017012,
+   "latency_s": 3.007138399989344,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 799,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2270,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017312000000000002,
+   "latency_s": 3.321983799978625,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2287,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00019892000000000003,
+   "latency_s": 3.726146399974823,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 943,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2292,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017512,
+   "latency_s": 3.66010079998523,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2310,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017752000000000002,
+   "latency_s": 3.269663200015202,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2314,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017152,
+   "latency_s": 3.057182499964256,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 806,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2319,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017672,
+   "latency_s": 3.2218330999603495,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 832,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2325,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017412,
+   "latency_s": 3.5605229000211693,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2327,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00023851999999999999,
+   "latency_s": 3.6846948000020348,
+   "usage": {
+    "input": 2,
+    "output": 125,
+    "cache_write": 841,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2333,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017472,
+   "latency_s": 3.1848438000306487,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 822,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2344,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017932,
+   "latency_s": 3.244428300007712,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 845,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2357,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017412,
+   "latency_s": 5.188875599997118,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2371,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017342000000000003,
+   "latency_s": 3.196658600005321,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 813,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2374,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017322000000000003,
+   "latency_s": 3.2407603000174277,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2377,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017242000000000003,
+   "latency_s": 3.1867306999629363,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 808,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2387,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017442000000000003,
+   "latency_s": 3.125637100019958,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2392,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017682000000000003,
+   "latency_s": 3.467367600009311,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2418,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018562,
+   "latency_s": 3.031743700033985,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 864,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2422,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017342,
+   "latency_s": 3.321348700032104,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 803,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2423,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017762,
+   "latency_s": 3.7005698999855667,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2424,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017642000000000002,
+   "latency_s": 3.236265800020192,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2427,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00023632,
+   "latency_s": 3.56158239999786,
+   "usage": {
+    "input": 2,
+    "output": 101,
+    "cache_write": 890,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2442,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017302000000000002,
+   "latency_s": 3.0735808999743313,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2443,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017182000000000002,
+   "latency_s": 3.407329200010281,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 805,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2445,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017422000000000002,
+   "latency_s": 3.0327320999931544,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2459,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017162000000000001,
+   "latency_s": 2.9610079000121914,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2473,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017522000000000002,
+   "latency_s": 3.3331209999741986,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 822,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2493,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018042,
+   "latency_s": 3.2190746999694966,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2494,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017382,
+   "latency_s": 3.023612899996806,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 805,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2496,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017702,
+   "latency_s": 2.9929332000319846,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2510,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017462000000000003,
+   "latency_s": 3.0384311999659985,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 809,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2514,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018042,
+   "latency_s": 3.1926347000407986,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 838,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2523,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00020352,
+   "latency_s": 3.105964899994433,
+   "usage": {
+    "input": 2,
+    "output": 67,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2529,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017952000000000002,
+   "latency_s": 3.05843430000823,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 836,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2535,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017732,
+   "latency_s": 3.2130215000361204,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2536,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00017832000000000001,
+   "latency_s": 3.0533057000138797,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2549,
+   "reply": "card_usage_issues",
+   "pred": "card_usage_issues",
+   "cost_usd": 0.00020612,
+   "latency_s": 3.296847000019625,
+   "usage": {
+    "input": 2,
+    "output": 65,
+    "cache_write": 829,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2567,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00019752,
+   "latency_s": 2.9492974000168033,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 926,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2578,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018512,
+   "latency_s": 3.379869600001257,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 864,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2580,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018512,
+   "latency_s": 3.007904800004326,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 864,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2585,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018772,
+   "latency_s": 3.0690566999837756,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 877,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2599,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00027822000000000003,
+   "latency_s": 4.006940899998881,
+   "usage": {
+    "input": 2,
+    "output": 92,
+    "cache_write": 1122,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2600,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018302000000000002,
+   "latency_s": 4.9489954999880865,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 851,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2604,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017822,
+   "latency_s": 3.3818014000426047,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 827,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2610,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017842000000000002,
+   "latency_s": 3.9071186000364833,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 828,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2616,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017432,
+   "latency_s": 3.1837815000326373,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 820,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2626,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018222,
+   "latency_s": 3.2250826999661513,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2645,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017262000000000004,
+   "latency_s": 2.974391600000672,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 809,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2646,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00016842000000000002,
+   "latency_s": 3.123659399978351,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 788,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2647,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017302000000000002,
+   "latency_s": 3.104314500000328,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 811,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2653,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017122,
+   "latency_s": 3.0774400000227615,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 802,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2658,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018882,
+   "latency_s": 3.1247040000162087,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 890,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2664,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017162000000000001,
+   "latency_s": 3.128782899992075,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 804,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2682,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017532,
+   "latency_s": 3.423938399995677,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2685,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00019032,
+   "latency_s": 3.1486588999978267,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 900,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2692,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00035672000000000004,
+   "latency_s": 4.535674100043252,
+   "usage": {
+    "input": 2,
+    "output": 293,
+    "cache_write": 1012,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2701,
+   "reply": "transfers",
+   "pred": "transfers",
+   "cost_usd": 0.00017712,
+   "latency_s": 3.2191206000279635,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 834,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2709,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017982000000000002,
+   "latency_s": 3.0527147999964654,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 845,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2722,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019692,
+   "latency_s": 3.1347848000004888,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 928,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2723,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018532,
+   "latency_s": 3.1266010999679565,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 870,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2732,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00018652000000000002,
+   "latency_s": 3.3125929999514483,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 876,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2738,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00017992,
+   "latency_s": 3.3154589000041597,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 843,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2753,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019212,
+   "latency_s": 2.9948150000418536,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 904,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2757,
+   "reply": "security_fraud",
+   "pred": "security_fraud",
+   "cost_usd": 0.00019192000000000002,
+   "latency_s": 3.2459639000007883,
+   "usage": {
+    "input": 2,
+    "output": 7,
+    "cache_write": 903,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2761,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017512000000000002,
+   "latency_s": 3.475904499995522,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2768,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017711999999999998,
+   "latency_s": 3.3701595999882556,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 824,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2769,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017652,
+   "latency_s": 3.761226699978579,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 821,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2784,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018132,
+   "latency_s": 3.6335626000072807,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 845,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2789,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00017892,
+   "latency_s": 3.6535583999939263,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 833,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2805,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017402000000000002,
+   "latency_s": 3.1924625000101514,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 816,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2814,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017442000000000003,
+   "latency_s": 3.3254937999881804,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2816,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017222000000000003,
+   "latency_s": 3.1064785000053234,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 807,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2830,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017042,
+   "latency_s": 3.422355599992443,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 798,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2837,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017682000000000003,
+   "latency_s": 3.1171963000088,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 830,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2846,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017782,
+   "latency_s": 3.499272499990184,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 825,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2857,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017302,
+   "latency_s": 3.2609134999802336,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 801,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2861,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017622000000000002,
+   "latency_s": 3.474984099972062,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2864,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017402000000000002,
+   "latency_s": 3.0164717999869026,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 806,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2870,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018242,
+   "latency_s": 3.033170999959111,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2882,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018292000000000002,
+   "latency_s": 3.055763000040315,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 853,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2886,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00021172,
+   "latency_s": 3.15773179999087,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 997,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2891,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018192,
+   "latency_s": 3.0929202999686822,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 848,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2898,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00018172,
+   "latency_s": 3.169914099969901,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 847,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2904,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00023532000000000002,
+   "latency_s": 4.0294993000570685,
+   "usage": {
+    "input": 2,
+    "output": 119,
+    "cache_write": 840,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2909,
+   "reply": "fx_and_fees",
+   "pred": "fx_and_fees",
+   "cost_usd": 0.00019512,
+   "latency_s": 3.1389636999811046,
+   "usage": {
+    "input": 2,
+    "output": 9,
+    "cache_write": 914,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2923,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017742,
+   "latency_s": 3.14708680001786,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 823,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2925,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00017662,
+   "latency_s": 3.387614000006579,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2930,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018442000000000003,
+   "latency_s": 3.5284506999887526,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 858,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2931,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00020002,
+   "latency_s": 3.1739377999911085,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 936,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2936,
+   "reply": "card_orders_delivery",
+   "pred": "card_orders_delivery",
+   "cost_usd": 0.00018522000000000002,
+   "latency_s": 3.27094620000571,
+   "usage": {
+    "input": 2,
+    "output": 10,
+    "cache_write": 862,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2960,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017642000000000002,
+   "latency_s": 3.0910504999919794,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 828,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2969,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017422000000000002,
+   "latency_s": 3.2826812000130303,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 817,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2980,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017522000000000002,
+   "latency_s": 3.3510663000051863,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 822,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2987,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00023962,
+   "latency_s": 3.596420700021554,
+   "usage": {
+    "input": 2,
+    "output": 118,
+    "cache_write": 864,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2993,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00017362000000000004,
+   "latency_s": 3.1543285999796353,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 814,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 2997,
+   "reply": "top_ups",
+   "pred": "top_ups",
+   "cost_usd": 0.00018342000000000003,
+   "latency_s": 3.170012799964752,
+   "usage": {
+    "input": 2,
+    "output": 6,
+    "cache_write": 863,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3009,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017842000000000002,
+   "latency_s": 3.5338166000437923,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 833,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3031,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017562,
+   "latency_s": 3.0617939999792725,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 819,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3033,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017822,
+   "latency_s": 3.121385200007353,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 832,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3035,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017282000000000002,
+   "latency_s": 3.1471954000298865,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 805,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3039,
+   "reply": "identity_and_account",
+   "pred": "identity_and_account",
+   "cost_usd": 0.00017542000000000002,
+   "latency_s": 3.345318200008478,
+   "usage": {
+    "input": 2,
+    "output": 8,
+    "cache_write": 818,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3042,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017152,
+   "latency_s": 3.3509746000054292,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 806,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3062,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016652,
+   "latency_s": 3.095409000001382,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 781,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3065,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00016952000000000002,
+   "latency_s": 3.3177228000131436,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 796,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3066,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017272,
+   "latency_s": 3.0447720999945886,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  },
+  {
+   "i": 3072,
+   "reply": "product_info",
+   "pred": "product_info",
+   "cost_usd": 0.00017272,
+   "latency_s": 3.293764400004875,
+   "usage": {
+    "input": 2,
+    "output": 5,
+    "cache_write": 812,
+    "cache_read": 762
+   }
+  }
+ ],
+ "note": "run through the Claude Code CLI; cost is the API-list-price equivalent it reports"
+}

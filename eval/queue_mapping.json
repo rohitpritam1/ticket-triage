@@ -1,4 +1,5 @@
 {
+ "version": "v2 2026-12-14 (apple_pay_or_google_pay moved from card_usage_issues to top_ups; v1 is eval/queue_mapping_v1_2026-12-13.json)",
  "queues": {
   "card_orders_delivery": [
    "card_arrival",
@@ -20,8 +21,7 @@
    "declined_cash_withdrawal",
    "pending_card_payment",
    "pending_cash_withdrawal",
-   "wrong_amount_of_cash_received",
-   "apple_pay_or_google_pay"
+   "wrong_amount_of_cash_received"
   ],
   "security_fraud": [
    "lost_or_stolen_card",
@@ -47,7 +47,8 @@
    "top_up_by_cash_or_cheque",
    "top_up_failed",
    "balance_not_updated_after_bank_transfer",
-   "top_up_by_card_charge"
+   "top_up_by_card_charge",
+   "apple_pay_or_google_pay"
   ],
   "transfers": [
    "cancel_transfer",

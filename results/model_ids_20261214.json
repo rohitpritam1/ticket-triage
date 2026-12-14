@@ -1,0 +1,26 @@
+{
+ "sonnet": {
+  "model_ids": [
+   "claude-sonnet-5-5"
+  ],
+  "cost": 0.002648,
+  "usage": {
+   "input": 2,
+   "output": 4,
+   "cache_write": 651,
+   "cache_read": 0
+  }
+ },
+ "haiku": {
+  "model_ids": [
+   "claude-haiku-5-5"
+  ],
+  "cost": 0.00013659999999999999,
+  "usage": {
+   "input": 2,
+   "output": 4,
+   "cache_write": 672,
+   "cache_read": 0
+  }
+ }
+}

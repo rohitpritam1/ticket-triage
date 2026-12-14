@@ -1,8 +1,13 @@
-numpy>=1.26
-pandas>=2.0
-scikit-learn>=1.4
-matplotlib>=3.8
-sentence-transformers>=3.0
-anthropic>=0.40
-truststore
-pytest
+# Versions below are the ones installed in the .venv that produced the results (Python 3.11.9).
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.27.1
+truststore==0.10.5
+pytest==9.2.0
+# Only the --backend api path needs this. It was NOT installed when the results were produced (the runs used the claude-cli
+# backend), so the api path is covered by unit tests of its price table but was not run end to end here.
+anthropic>=1.0,<2

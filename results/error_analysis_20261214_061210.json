@@ -1,0 +1,336 @@
+{
+ "timestamp": "2026-12-14T06:12:09",
+ "mapping_v2": "2026-12-14",
+ "runs": {
+  "llm_fewshot_haiku_20261213_061921.json": {
+   "n": 400,
+   "accuracy_v1_mapping": 0.855,
+   "accuracy_v2_mapping": 0.87,
+   "mapping_in_run": "v1 2026-12-13"
+  },
+  "llm_fewshot_haiku_20261214_051617.json": {
+   "n": 400,
+   "accuracy_v1_mapping": 0.845,
+   "accuracy_v2_mapping": 0.86,
+   "mapping_in_run": "v2 2026-12-14"
+  },
+  "llm_retrieval_haiku_20261214_061045.json": {
+   "n": 400,
+   "accuracy_v1_mapping": 0.9525,
+   "accuracy_v2_mapping": 0.9675,
+   "mapping_in_run": "v2 2026-12-14"
+  },
+  "llm_zeroshot_haiku_20261214_054546.json": {
+   "n": 400,
+   "accuracy_v1_mapping": 0.8425,
+   "accuracy_v2_mapping": 0.855,
+   "mapping_in_run": "v2 2026-12-14"
+  },
+  "llm_zeroshot_sonnet_20261213_061244.json": {
+   "n": 400,
+   "accuracy_v1_mapping": 0.9175,
+   "accuracy_v2_mapping": 0.9325,
+   "mapping_in_run": "v1 2026-12-13"
+  }
+ },
+ "apple_pay_intent": {
+  "train_rows": 126,
+  "train_rows_about_topping_up": 111,
+  "test_rows": 40,
+  "note": "keyword count on the training set (top up, topping, add money, deposit, load, fund); a lower bound"
+ },
+ "sonnet_zeroshot_errors_v2": {
+  "n_errors": 27,
+  "by_group": {
+   "boundary": 23,
+   "label_noise": 2,
+   "llm_wrong": 2
+  },
+  "by_intent": [
+   [
+    "get_physical_card",
+    4
+   ],
+   [
+    "fiat_currency_support",
+    3
+   ],
+   [
+    "top_up_by_bank_transfer_charge",
+    3
+   ],
+   [
+    "get_disposable_virtual_card",
+    3
+   ],
+   [
+    "balance_not_updated_after_bank_transfer",
+    3
+   ],
+   [
+    "extra_charge_on_statement",
+    1
+   ],
+   [
+    "exchange_via_app",
+    1
+   ],
+   [
+    "contactless_not_working",
+    1
+   ],
+   [
+    "card_payment_not_recognised",
+    1
+   ],
+   [
+    "topping_up_by_card",
+    1
+   ],
+   [
+    "declined_transfer",
+    1
+   ],
+   [
+    "reverted_card_payment?",
+    1
+   ],
+   [
+    "transfer_into_account",
+    1
+   ],
+   [
+    "getting_spare_card",
+    1
+   ],
+   [
+    "cash_withdrawal_not_recognised",
+    1
+   ],
+   [
+    "country_support",
+    1
+   ]
+  ],
+  "reader": "one reader (the author); a judgement, not a measurement",
+  "errors": [
+   {
+    "intent": "extra_charge_on_statement",
+    "true_queue_v2": "fx_and_fees",
+    "llm_queue": "disputes_refunds",
+    "text": "It's been two weeks, why has the transaction for $1.00 not been reversed?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "fiat_currency_support",
+    "true_queue_v2": "product_info",
+    "llm_queue": "fx_and_fees",
+    "text": "How do I change currencies to euros?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "fiat_currency_support",
+    "true_queue_v2": "product_info",
+    "llm_queue": "fx_and_fees",
+    "text": "Do you happen to do exchanges of EUR?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "fiat_currency_support",
+    "true_queue_v2": "product_info",
+    "llm_queue": "fx_and_fees",
+    "text": "Do you support the exchange of EUR from my currency.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "exchange_via_app",
+    "true_queue_v2": "fx_and_fees",
+    "llm_queue": "product_info",
+    "text": "How would I use my money in a different country?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "contactless_not_working",
+    "true_queue_v2": "card_usage_issues",
+    "llm_queue": "card_orders_delivery",
+    "text": "what is the charges for new card?",
+    "group": "label_noise",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "top_up_by_bank_transfer_charge",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "fx_and_fees",
+    "text": "I would like to make a transfer. How much does it cost?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "top_up_by_bank_transfer_charge",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "fx_and_fees",
+    "text": "I need to make a transfer, what will the fee be?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "top_up_by_bank_transfer_charge",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "transfers",
+    "text": "Please tell me about SWIFT transfers at this bank.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "card_payment_not_recognised",
+    "true_queue_v2": "security_fraud",
+    "llm_queue": "fx_and_fees",
+    "text": "Some of my card payments look different than where I purchased products from. Why is that?",
+    "group": "llm_wrong",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_physical_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "security_fraud",
+    "text": "I cannot seem to find my PIN. Where is it?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_physical_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "security_fraud",
+    "text": "How do I set-up my PIN for the new card?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_physical_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "product_info",
+    "text": "do i need a pin",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_physical_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "security_fraud",
+    "text": "What is my card's PIN?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "topping_up_by_card",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "transfers",
+    "text": "Can I transfer money to my credit card?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "declined_transfer",
+    "true_queue_v2": "transfers",
+    "llm_queue": "card_usage_issues",
+    "text": "The card got declined twice when I tried to use it to buy something online yesterday.",
+    "group": "label_noise",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "reverted_card_payment?",
+    "true_queue_v2": "disputes_refunds",
+    "llm_queue": "card_usage_issues",
+    "text": "My credit card cancelled a payment for a purchase.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "transfer_into_account",
+    "true_queue_v2": "transfers",
+    "llm_queue": "top_ups",
+    "text": "I don't know what to do. Should I transfer funds. My account is out of money.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "getting_spare_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "product_info",
+    "text": "Am I allowed to give my daughter one of my cards to use?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_disposable_virtual_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "product_info",
+    "text": "can i get a description of how to use a disposable virtual card",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_disposable_virtual_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "product_info",
+    "text": "Can you explain the disposable cards to me?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "get_disposable_virtual_card",
+    "true_queue_v2": "card_orders_delivery",
+    "llm_queue": "product_info",
+    "text": "Can you explain disposable cards?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "balance_not_updated_after_bank_transfer",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "transfers",
+    "text": "How long will it take for my transferred money to show up?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "balance_not_updated_after_bank_transfer",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "transfers",
+    "text": "How long does it take for an international transfer into my account?",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "balance_not_updated_after_bank_transfer",
+    "true_queue_v2": "top_ups",
+    "llm_queue": "transfers",
+    "text": "I transferred some money but it is yet to arrive.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "cash_withdrawal_not_recognised",
+    "true_queue_v2": "security_fraud",
+    "llm_queue": "card_usage_issues",
+    "text": "I didn't get cash from an ATM, but the app says I did",
+    "group": "llm_wrong",
+    "was_error_under_v1": true
+   },
+   {
+    "intent": "country_support",
+    "true_queue_v2": "product_info",
+    "llm_queue": "card_orders_delivery",
+    "text": "I need a card, but I'm in the US at the moment.",
+    "group": "boundary",
+    "was_error_under_v1": true
+   }
+  ]
+ },
+ "sonnet_errors_removed_by_v2": 6
+}

@@ -49,3 +49,12 @@ def test_queue_sizes_are_reasonable():
     queues, _ = load_mapping()
     assert min(len(v) for v in queues.values()) >= 3
     assert MAPPING_FILE.exists()
+
+
+def test_apple_pay_is_a_top_up_in_v2():
+    m = intent_to_queue()
+    assert m["apple_pay_or_google_pay"] == "top_ups"
+    v1 = intent_to_queue(MAPPING_FILE.parent / "queue_mapping_v1_2026-12-13.json")
+    assert v1["apple_pay_or_google_pay"] == "card_usage_issues"
+    diff = {k for k in m if m[k] != v1[k]}
+    assert diff == {"apple_pay_or_google_pay"}  # v2 changes exactly one intent

@@ -22,3 +22,11 @@ def test_sample_is_deterministic_and_seed_sensitive():
     t = _fake_test()
     assert (stratified_sample(t) == stratified_sample(t)).all()
     assert not (stratified_sample(t, seed=SAMPLE_SEED + 1) == stratified_sample(t)).all()
+
+
+def test_raw_files_match_recorded_sha256():
+    import pytest
+    from triage.data import RAW, SHA256, sha256_of
+    if not (RAW / "train.csv").exists():
+        pytest.skip("raw data not fetched")
+    assert all(sha256_of(RAW / f) == h for f, h in SHA256.items())
