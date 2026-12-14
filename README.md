@@ -1,6 +1,6 @@
 # Do we need an LLM to route support tickets?
 
-**On this benchmark, a small embedding model with logistic regression routes 97.0% of tickets to the right queue. An LLM with no examples (Sonnet) gets 93.3%, at roughly 2,000 to 12,000 times the cost per ticket depending on how it is called, and about 460 times slower. An LLM that is shown labelled tickets (Haiku with the 5 most similar) catches up to 96.8%, at roughly 140 to 750 times the cost.**
+**On this benchmark, a small embedding model with logistic regression, trained on all 10,003 training tickets with their 77 intent labels, routes 97.0% of tickets to the right queue. Trained on the 9 queue labels only it gets 94.3%, level with Sonnet. An LLM with no examples (Sonnet) gets 93.3%, at roughly 2,000 to 12,000 times the cost per ticket depending on how it is called, and about two orders of magnitude slower (2.9 s per call through the CLI, which includes start-up, against 6.3 ms in process). An LLM that is shown labelled tickets (Haiku with the 5 most similar) catches up to 96.8%, at roughly 140 to 750 times the cost.**
 
 **Personal demonstration project.** Public data only.
 
@@ -12,8 +12,8 @@ A head of support wants incoming tickets sent to the right team. The choice is b
 
 - **Ship** the embedding model with logistic regression (MiniLM + LR) and a confidence threshold. Right queue on 97.0% of the 400-ticket sample and 96.9% of all 3,080 test tickets.
 - **Cost:** about $0.0024 per 10,000 tickets in CPU time (an assumed $0.10 per vCPU-hour). Sonnet with no examples costs $29.44 per 10,000 as measured through the CLI, and an estimated $4.78 to $18.13 on a direct API call (`results/cost_basis_20261214_061209.json`). At 1,000,000 tickets a month that is about $480 to $1,800 (estimate) or $2,900 (as measured).
-- **Use the LLM only when you have no labels.** Sonnet zero-shot is the answer for the first days. With about 10 labelled tickets per intent (770 in total) MiniLM + LR is level with it, and with 20 per intent it is ahead.
-- **Revisit** if the queue list changes, if real tickets turn out much longer or messier than these, or if you cannot host an embedding model. In that case an LLM with retrieved labelled examples is the fallback (96.8% in this test). A Sonnet version of that set-up was not tested.
+- **Use the LLM only when you have no labels.** Sonnet zero-shot is the answer for the first days. With intent-level labels, about 10 per intent (770 in total) puts MiniLM + LR level with it, and 20 per intent puts it ahead. If you only have queue labels, MiniLM + LR is level with Sonnet even with all 10,003 tickets (94.3%), and there is no learning curve for that case, so how many labels it needs is not known.
+- **Revisit** if the queue list changes, if real tickets turn out much longer or messier than these, or if you cannot host an embedding model. In that case an LLM with retrieved labelled examples is the fallback (96.8% in this test), though finding the similar tickets still needs an embedding step. A Sonnet version of that set-up was not tested.
 
 ## Data
 
@@ -45,7 +45,7 @@ All numbers are from `results/summary_20261214_061300.json` (queue mapping v2). 
 | LLM few-shot, 4 random per queue (Haiku) | 86.0% (82.5-89.2) | 0.861 | not run | n/a | $1.58 | 4.9 s* |
 | LLM + 5 nearest labelled tickets (Haiku) | 96.8% (95.0-98.2) | 0.969 | not run | n/a | $1.83 | 3.7 s* |
 
-LLM cost is as measured through the Claude Code CLI (an upper bound, see below). \*The Haiku v2 runs shared this PC with other jobs, so their latency is higher than a quiet run and not comparable with the Sonnet figure.
+LLM cost is as measured through the Claude Code CLI (it includes CLI overhead, see below). \*The Haiku v2 runs shared this PC with other jobs, so their latency is higher than a quiet run and not comparable with the Sonnet figure.
 
 - Paired on the same 400 tickets, Sonnet zero-shot is 3.8 points below MiniLM + LR (95% interval 1.5 to 6.0) and 1.0 point below MiniLM trained on queue labels only (interval from 4.0 points below to 1.8 above, so not separable).
 - Haiku with 5 nearest labelled tickets is level with MiniLM + LR (difference -0.3 points, interval -1.8 to 1.2) and 2.5 points above MiniLM trained on queue labels only (interval 0.5 to 4.5).
@@ -96,7 +96,7 @@ An audit of Sonnet's errors against the message text found that the hand-made qu
 - **The LLM was tested mostly in weak set-ups.** The classic models were fitted on 10,003 tickets with 77-way intent labels, which is finer than the 9 queues. The zero-shot LLMs got no examples. The fairer set-ups were run for Haiku only (4 random examples, and 5 retrieved examples). Sonnet with retrieved examples was not run (about $1.2, over the budget for the fixes), and it would probably score at least as well as Haiku with them. So the LLM side of the comparison is understated. MiniLM trained on queue labels only is the fair classic comparison for a desk that has queue labels and no intent labels: 94.3%, level with Sonnet zero-shot.
 - One prompt per LLM, not tuned. A better prompt could narrow the gap.
 - The LLMs were scored on 400 tickets only. The intervals are wider than for the classic models on 3,080.
-- LLM cost and latency come from the Claude Code CLI. Cost is an upper bound. The direct-API figures are estimates built from token counts, with an estimated split of system and ticket tokens.
+- LLM cost and latency come from the Claude Code CLI. Cost includes about 650 tokens of CLI overhead per call, so it is usually above a direct API call (the uncached Haiku few-shot estimate is the exception). The direct-API figures are estimates built from token counts, with an estimated split of system and ticket tokens.
 - The hybrid gain at threshold 0.5 is not statistically separable from MiniLM alone.
 - Sonnet zero-shot was run once, under mapping v1, and re-scored under v2 from its saved answers. The Haiku few-shot run was repeated under v2 because its examples depend on the mapping, so its number moved from 85.5% to 86.0% partly from a new draw of examples.
 - A first LLM attempt passed the system prompt on the command line in a way that can be mangled on Windows. It was discarded and everything was rerun with a prompt file (see the end of `eval/PROTOCOL.md`).
@@ -135,7 +135,7 @@ python -m triage.error_analysis                # error audit and the v1/v2 compa
 
 **Models.** Sonnet zero-shot: `claude-sonnet-5-5`. Haiku runs: `claude-haiku-5-5`. The runs used the CLI aliases `sonnet` and `haiku`. The resolved ids are recorded in the 2026-12-14 results files, and in `results/model_ids_20261214.json` for the 2026-12-13 Sonnet run (the alias was checked on the 14th, not on the day of the run).
 
-Python 3.11.9. Runtime on this PC (CPU only): about 7 minutes for the classic models, about 7 minutes for the learning curve, and about 20 to 35 minutes for each LLM system run one call at a time.
+Python 3.11.9. Runtime on this PC (CPU only): about 7 minutes for the classic models, about 7 minutes for the learning curve, and about 20 to 35 minutes for each LLM system. The Sonnet run used up to 3 calls in parallel, which `triage.run_llm` does not set by default.
 API-equivalent cost of all runs behind the published numbers: Sonnet zero-shot $1.18 (run 2026-12-13), Haiku few-shot $0.06 (rerun under v2), Haiku zero-shot $0.06 and Haiku retrieval $0.07, about $1.37 in total. The 2026-12-14 additions cost about $0.20. The discarded first attempt cost about $1.02 more. The cap for the fixes was $1.5.
 
 Data: BANKING77, Casanueva et al. 2020, CC BY 4.0.
